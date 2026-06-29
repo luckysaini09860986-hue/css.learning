@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transition</title>
+    <style>
+        .box{
+            height: 50px;
+            width: 50px;
+            border: 2px solid black;
+            border-radius: 5px;
+            
+            position: relative;
+            top: 50px;
+            left: 100px;
+           margin: 20px;
+           padding: 5px;
+            
+            transition: all 1sec ease-in;
+        }
+        
+        #box1{
+            background-color: lime; transform: transform 0.3s ease; }
+            #box1:hover{
+                  transform: scale(1.1)
+              
+            }
+
+                #box2{
+            background-color:blueviolet;}
+            #box2:hover{
+                transform: translate(50px ,50px)
+            }
+            
+                #box3{
+            background-color: indianred;}
+
+            #box3:hover{
+                transform:skew(45deg);
+            }
+                #box4{
+            background-color: violet;}
+            #box4:hover{
+                transform: rotatey(45deg);
+            }
+            
+            
+
+
+
+    </style>
+</head>
+<body>
+    <div  id="box1" class="box">Rotate</div>
+    <div id="box2" class="box">scale</div>
+    <div id="box3" class="box">size</div>
+    <div id="box4" class="box">fixed</div>
+    
+</body>
+</html>
